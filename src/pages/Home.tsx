@@ -4,8 +4,8 @@ import { useReveal } from '../hooks/useReveal';
 
 const recentWorks = [
   { company: 'B.G. Shirke Construction Technology', work: 'CIDCO Mass Housing Project – Dronagiri', type: 'Govt' },
-  { company: 'B.G. Shirke Construction Technology', work: 'Nhuva Housing Project – Khani', type: 'Govt' },
-  { company: 'B.G. Shirke Construction Technology', work: 'PMAY Project Mhada – Ambarnath', type: 'Govt' },
+  { company: 'B.G. Shirke Construction Technology', work: 'Nhuva Housing Project – Khoni', type: 'Govt' },
+  { company: 'B.G. Shirke Construction Technology', work: 'PMAY Project Mahada – Ambarnath', type: 'Govt' },
   { company: 'B.G. Shirke Construction Technology', work: 'PMAY Mass Housing Project – Nawade', type: 'Govt' },
   { company: 'Shapoorji Pallonji & Co.', work: 'Commercial Project – Andheri', type: 'Private' },
   { company: 'Shree Sawan Builders', work: 'Residential Electrical Works', type: 'Private' },
